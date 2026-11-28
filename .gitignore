@@ -1,0 +1,26 @@
+# Private submission and editorial materials
+/private/
+/submission/
+/editorial-manager/
+/editorial_manager/
+/reviewer-materials/
+/reviewer_materials/
+/correspondence/
+/receipts/
+/local-evidence/
+/private-research/
+*.eml
+*.msg
+
+# Local LaTeX and analysis byproducts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+__pycache__/
+*.py[cod]
+.DS_Store
