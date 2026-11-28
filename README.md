@@ -39,3 +39,23 @@ Full assembly restores and verifies all 205 original replay paths. Ten analysis 
 | `experiment/` | Frozen packet, contract, scoring, symbolic and source-fit programs |
 
 The study-specific source is supplied for research review. The author controls any subsequent software-license grant. Upstream benchmark and software terms are recorded in the data package.
+
+## Manuscript submission record
+
+**Title:** Numerical recovery and evidence integrity in AI-generated financial answers
+
+**Journal:** International Journal of Accounting Information Systems (Elsevier)
+
+**Submitted:** November 29, 2026
+
+**Submitted version:** v1.9-r4
+
+**Article type:** Full Length Article
+
+**Derived research data:** https://doi.org/10.7910/DVN/RC1FGV
+
+The original computational research commit referenced in the submitted manuscript is:
+
+`5d71d7ff123ec6f5b2ffcddf1bf3e136c5571f2b`
+
+Private submission documents and research archives are retained separately from the public repository.
