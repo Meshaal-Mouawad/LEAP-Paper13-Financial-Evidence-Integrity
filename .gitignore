@@ -24,3 +24,5 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+/.paper13-private/

@@ -59,3 +59,7 @@ The original computational research commit referenced in the submitted manuscrip
 `5d71d7ff123ec6f5b2ffcddf1bf3e136c5571f2b`
 
 Private submission documents and research archives are retained separately from the public repository.
+
+## November 2026 reproducibility update
+
+See [v2.0-r15 figure and analysis release](releases/v2.0-r15-jcae/README.md).

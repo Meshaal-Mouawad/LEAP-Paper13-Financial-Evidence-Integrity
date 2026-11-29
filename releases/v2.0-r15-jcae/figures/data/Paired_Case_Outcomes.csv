@@ -1,0 +1,25 @@
+case_id,fault,rater_replay,numeric_panel_accept,symbolic_panel_accept,typed_reference_accept,source_derived_verdict,source_derived_final,fit_error
+C001,wrong_location,1,False,False,False,REJECT,CORRECT,
+C002,equal_number_cross_role,1,True,False,False,REJECT,CORRECT,
+C003,wrong_location,1,False,False,False,REJECT,CORRECT,
+C004,wrong_period,1,True,True,False,REJECT,CORRECT,
+C005,wrong_period,1,True,True,False,REJECT,CORRECT,
+C006,wrong_period,1,True,True,False,REJECT,CORRECT,
+C007,wrong_unit,1,True,True,False,ABSTAIN,WITHHELD,unknown source unit
+C008,wrong_unit,1,True,True,False,ABSTAIN,WITHHELD,unknown source unit
+C009,wrong_unit,1,True,True,False,REJECT,CORRECT,
+C010,missing_link,1,False,False,False,ABSTAIN,CORRECT,
+C011,missing_link,1,False,False,False,ABSTAIN,CORRECT,
+C012,missing_link,1,False,False,False,ABSTAIN,CORRECT,
+C013,wrong_location,1,False,False,False,REJECT,CORRECT,
+C014,wrong_location,1,False,False,False,REJECT,CORRECT,
+C015,wrong_location,1,False,False,False,REJECT,CORRECT,
+C016,wrong_period,1,True,True,False,REJECT,CORRECT,
+C017,wrong_period,1,True,True,False,REJECT,CORRECT,
+C018,wrong_period,1,True,True,False,REJECT,CORRECT,
+C019,wrong_unit,1,True,True,False,REJECT,WITHHELD,r20: 2 row matches
+C020,wrong_unit,1,True,True,False,REJECT,CORRECT,
+C021,wrong_unit,1,True,True,False,REJECT,CORRECT,
+C022,missing_link,1,False,False,False,ABSTAIN,CORRECT,
+C023,missing_link,1,False,False,False,ABSTAIN,CORRECT,
+C024,missing_link,1,False,False,False,ABSTAIN,CORRECT,

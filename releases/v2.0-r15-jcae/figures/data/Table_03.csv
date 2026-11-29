@@ -1,0 +1,8 @@
+Fault,Numerical replay,Symbolic replay,Typed gate
+Incorrect source location,5/5,5/5,5/5
+Missing link,6/6,6/6,6/6
+"Equal number, incorrect role",0/1,1/1,1/1
+Incorrect reporting period,0/6,0/6,6/6
+Incorrect unit,0/6,0/6,6/6
+Total rejected,11/24,12/24,24/24
+Intact proposals preserved,24/24,24/24,24/24
